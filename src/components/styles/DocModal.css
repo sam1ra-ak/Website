@@ -1,0 +1,69 @@
+.doc-overlay {
+  position: fixed; inset: 0; z-index: 99999;
+  background: rgba(8, 5, 12, 0.78); backdrop-filter: blur(6px);
+  display: flex; align-items: center; justify-content: center; padding: 24px;
+  animation: docFade 0.25s ease;
+}
+@keyframes docFade { from { opacity: 0; } }
+.doc-panel {
+  width: min(820px, 100%); max-height: calc(100vh - 48px);
+  display: flex; flex-direction: column;
+  background: #120c18; border: 1px solid #3a2a4c; border-radius: 16px;
+  box-shadow: 0 30px 90px rgba(127, 64, 255, 0.28); overflow: hidden;
+  animation: docRise 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.doc-panel-resume { width: min(900px, 100%); }
+@keyframes docRise { from { transform: translateY(18px); opacity: 0; } }
+.doc-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 14px 18px; border-bottom: 1px solid #2c2433;
+  background: linear-gradient(90deg, rgba(245, 155, 248, 0.12), rgba(127, 64, 255, 0.12));
+}
+.doc-bar-title { font-weight: 500; letter-spacing: 0.3px; color: #f3eaf7; }
+.doc-bar-actions { display: flex; align-items: center; gap: 10px; }
+.doc-btn {
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 30px;
+  font-size: 13px; border: 1px solid #4a3a5c; color: #eadff2; background: transparent;
+  text-decoration: none; cursor: pointer; font-family: inherit; white-space: nowrap;
+}
+.doc-btn.primary { background: linear-gradient(90deg, #c2a4ff, #f59bf8); color: #1a0612; border-color: transparent; font-weight: 500; }
+.doc-btn:hover { transform: translateY(-1px); }
+.doc-close {
+  width: 36px; height: 36px; border-radius: 50%; border: 1px solid #4a3a5c; background: transparent;
+  color: #eadff2; font-size: 20px; display: grid; place-items: center; cursor: pointer;
+}
+.doc-close:hover { border-color: #f59bf8; }
+.doc-body { overflow-y: auto; overscroll-behavior: contain; }
+.doc-resume-img { display: block; width: 100%; height: auto; background: #fff; }
+.doc-md { padding: 28px 34px 34px; color: #d9cfe0; font-size: 15.5px; line-height: 1.65; font-weight: 300; }
+.doc-md h1 { font-size: 32px; font-weight: 500; margin: 0 0 10px; color: #fff; }
+.doc-md h2 { font-size: 19px; font-weight: 500; margin: 26px 0 8px; color: #e7b9ff; }
+.doc-md h3 { font-size: 16px; font-weight: 500; margin: 18px 0 6px; color: #f3eaf7; }
+.doc-md p { margin: 0 0 12px; }
+.doc-md ul { margin: 0 0 12px; padding-left: 20px; }
+.doc-md li { margin-bottom: 6px; }
+.doc-md strong { color: #fff; font-weight: 500; }
+.doc-md code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.88em; background: #241a2e; border: 1px solid #3a2a4c; padding: 1px 6px; border-radius: 6px; color: #ffc6ea; }
+.doc-md a { color: #f59bf8; }
+.doc-cta {
+  margin-top: 28px; padding: 20px 22px; border-radius: 12px; border: 1px solid #3a2a4c;
+  background: radial-gradient(circle at 10% 0%, rgba(245, 155, 248, 0.18), transparent 60%), #17101f;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+}
+.doc-cta p { margin: 0; color: #f3eaf7; }
+@media (max-width: 600px) {
+  .doc-overlay { padding: 10px; }
+  .doc-md { padding: 20px; font-size: 14.5px; }
+  .doc-bar-title { font-size: 13px; }
+  .doc-btn { padding: 7px 12px; font-size: 12px; }
+}
+
+.doc-gallery { margin: 0 0 24px; }
+.doc-gallery-main { border-radius: 12px; overflow: hidden; border: 1px solid #3a2a4c; background: #0b080c; max-height: 56vh; overflow-y: auto; }
+.doc-gallery-main img { display: block; width: 100%; height: auto; }
+.doc-gallery figcaption { font-size: 13px; color: #a99bb5; margin: 8px 2px 10px; }
+.doc-thumbs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.doc-thumbs button { padding: 0; border: 2px solid transparent; border-radius: 8px; overflow: hidden; background: #0b080c; cursor: pointer; aspect-ratio: 16 / 10; }
+.doc-thumbs button img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; opacity: 0.6; transition: opacity 0.2s; }
+.doc-thumbs button.on { border-color: #f59bf8; }
+.doc-thumbs button.on img, .doc-thumbs button:hover img { opacity: 1; }

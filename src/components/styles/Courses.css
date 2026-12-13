@@ -1,0 +1,189 @@
+/* Styles for the sections added to the template: career extras, courses, education, work covers, techstack. */
+
+/* --- Career extras --- */
+.career-role { display: flex; flex-direction: column; }
+.career-logo {
+  width: 52px; height: 52px; border-radius: 10px; overflow: hidden; display: grid; place-items: center;
+  background: #fff; margin-bottom: 14px; font-weight: 700; font-size: 15px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 8px 30px rgba(170, 66, 255, 0.15);
+}
+.career-logo img { width: 100%; height: 100%; object-fit: contain; }
+.career-info h4 .career-type { color: #8c8496; font-weight: 300; font-size: 0.7em; }
+.career-info h6 { margin: 0; font-size: 14px; font-weight: 300; color: #8c8496; letter-spacing: 0.5px; }
+.career-info-box .career-details { width: 40%; }
+.career-info-box .career-details p { width: 100%; }
+.career-details .career-cat { color: var(--accentColor); font-style: italic; margin-bottom: 8px !important; }
+.career-details ul { margin: 12px 0 0; padding-left: 18px; font-size: 14px; font-weight: 300; line-height: 20px; color: #c9c1cf; }
+.career-details li { margin-bottom: 6px; }
+.course-link { color: #f59bf8; border-bottom: 1px dashed rgba(245, 155, 248, 0.6); }
+.course-link:hover { border-bottom-style: solid; }
+@media only screen and (max-width: 1024px) {
+  .career-info-box .career-details { width: 100%; }
+}
+
+/* --- Courses I Teach --- */
+.courses-section { margin: 0 auto 160px; }
+.courses-section h2, .edu-section h2, .techstack h2 {
+  font-size: 70px; line-height: 70px; font-weight: 400; text-align: center; margin: 0 0 30px;
+  background: linear-gradient(0deg, #7f40ff, #ffffff); background-clip: text; -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+}
+.courses-section h2 span, .edu-section h2 span { font-weight: 300; }
+.courses-lead { text-align: center; color: #a59dad; font-weight: 300; max-width: 640px; margin: 0 auto 60px; }
+.courses-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; border-top: 1px solid #363636; }
+.course-card { padding: 40px; border-bottom: 1px solid #363636; position: relative; scroll-margin-top: 120px; transition: background 0.4s; }
+.course-card:nth-child(odd) { border-right: 1px solid #363636; }
+.course-card:hover, .course-card:target { background: radial-gradient(circle at 0% 0%, rgba(194, 164, 255, 0.12), transparent 60%); }
+.course-card:target { box-shadow: inset 0 0 0 1px #f59bf8; }
+.course-top { display: flex; justify-content: space-between; align-items: baseline; }
+.course-num { font-size: 48px; font-weight: 500; color: #3b3342; }
+.course-code { color: var(--accentColor); letter-spacing: 2px; font-size: 14px; }
+.course-card h3 { font-size: 26px; font-weight: 500; margin: 14px 0 6px; }
+.course-card h5 { margin: 0 0 16px; color: #f59bf8; font-weight: 400; font-size: 14px; letter-spacing: 0.5px; }
+.course-card p { font-size: 15px; font-weight: 300; line-height: 23px; color: #c9c1cf; margin: 0 0 10px; }
+.course-card .course-prereq { color: #8c8496; font-size: 13px; }
+.course-catalog { display: inline-flex; gap: 6px; align-items: center; color: var(--accentColor); font-size: 14px; letter-spacing: 1px; margin-top: 6px; }
+@media only screen and (max-width: 900px) {
+  .courses-grid { grid-template-columns: 1fr; }
+  .course-card:nth-child(odd) { border-right: 0; }
+  .courses-section h2, .edu-section h2, .techstack h2 { font-size: 46px; line-height: 50px; }
+}
+
+/* --- Work covers (in place of screenshots) --- */
+.work-cover {
+  width: 100%; min-height: 300px; border-radius: 12px; padding: 34px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px;
+  background: radial-gradient(circle at 15% 10%, rgba(245, 155, 248, 0.28), transparent 55%), radial-gradient(circle at 90% 90%, rgba(127, 64, 255, 0.35), transparent 60%), #151018;
+  border: 1px solid #2c2433;
+}
+.work-cover img, .work-cover-mono { width: 72px; height: 72px; border-radius: 14px; background: #fff; object-fit: contain; }
+.work-cover-mono { display: grid; place-items: center; color: #1a0612; background: #f59bf8; font-weight: 700; }
+.work-cover p { margin: 0; font-size: 16px; line-height: 25px; font-weight: 300; color: #ddd4e3; }
+@media only screen and (max-height: 900px) { .work-cover { min-height: 240px; } }
+
+/* --- Education & honors --- */
+.edu-section { margin: 0 auto 160px; }
+.edu-section { padding-top: 140px; position: relative; z-index: 1; }
+.edu-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-bottom: 120px; border-top: 1px solid #2c2433; border-bottom: 1px solid #2c2433; }
+.edu-stats > div { padding: 34px 28px 36px; border-left: 1px solid #2c2433; min-width: 0; }
+.edu-stats > div:first-child { border-left: none; padding-left: 0; }
+.edu-stats h3 { font-size: clamp(40px, 4vw, 60px); line-height: 1; margin: 0; font-weight: 500; color: var(--accentColor); }
+.edu-stats p { margin: 14px 0 0; color: #a59dad; font-weight: 300; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }
+.edu-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 70px; margin-top: 60px; }
+.edu-item { padding: 0 0 26px; margin-bottom: 26px; border-bottom: 1px solid #363636; }
+.edu-item h4 { font-size: 33px; font-weight: 500; margin: 0; }
+.edu-item h4 span { font-weight: 300; color: #8c8496; font-size: 0.6em; }
+.edu-item h5 { font-size: 18px; color: var(--accentColor); font-weight: 400; margin: 8px 0; }
+.edu-item p { margin: 0; color: #c9c1cf; font-weight: 300; }
+.edu-col h6 { font-size: 14px; letter-spacing: 2px; text-transform: uppercase; color: #f59bf8; font-weight: 500; margin: 0 0 16px; }
+.edu-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.edu-tags span { border: 1px solid #3a3140; padding: 6px 12px; border-radius: 50px; font-size: 13px; font-weight: 300; color: #ddd4e3; }
+.edu-list { list-style: none; margin: 0 0 40px; padding: 0; }
+.edu-list li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #2a232f; font-weight: 300; font-size: 15px; }
+.edu-list strong { font-weight: 500; }
+.edu-list em { font-style: normal; color: #8c8496; white-space: nowrap; font-size: 14px; }
+@media only screen and (max-width: 900px) {
+  .edu-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .edu-stats > div { padding: 24px 18px; }
+  .edu-stats > div:nth-child(odd) { border-left: none; padding-left: 0; }
+  .edu-stats > div:nth-child(n+3) { border-top: 1px solid #2c2433; }
+  .edu-grid { grid-template-columns: 1fr; gap: 40px; }
+  .edu-list li { flex-direction: column; gap: 2px; }
+}
+
+/* --- Techstack --- */
+.techstack { position: relative; padding: 60px 0 0; }
+.balls { height: min(80vh, 720px); width: 100%; cursor: grab; }
+.techstack-list { margin: 0 auto; color: #c9c1cf; font-weight: 300; line-height: 26px; }
+
+/* the still avatar shows on screens without the 3D scene */
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+  .mobile-photo { display: block; position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); width: 360px; }
+  .mobile-photo img { width: 100%; filter: drop-shadow(0 0 40px rgba(194, 164, 255, 0.4)); }
+}
+.career-info h5 { text-transform: none; }
+
+/* rotating hero words: one at a time, sliding up */
+.rotator { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: 0.08em; }
+.rotator-word { display: inline-block; animation: rotatorIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes rotatorIn {
+  from { transform: translateY(105%); opacity: 0; filter: blur(4px); }
+  to { transform: translateY(0); opacity: 1; filter: blur(0); }
+}
+@media (prefers-reduced-motion: reduce) { .rotator-word { animation: none; } }
+.career-ext { display: inline-block; margin-top: 10px; font-size: 14px; color: #f59bf8; border-bottom: 1px dashed rgba(245, 155, 248, 0.6); }
+.career-ext:hover { border-bottom-style: solid; }
+
+/* --- Resume --- */
+.resume-section { margin: 0 auto 160px; text-align: center; }
+.resume-section h2 {
+  font-size: 70px; line-height: 70px; font-weight: 400; margin: 0 0 30px;
+  background: linear-gradient(0deg, #7f40ff, #ffffff); background-clip: text; -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+}
+.resume-section h2 span { font-weight: 300; }
+.resume-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px; }
+.resume-btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 14px 26px; border-radius: 8px; font-size: 15px; letter-spacing: 0.5px;
+  border: 1px solid #3a3140; color: #eae5ec; transition: border-color 0.3s, transform 0.3s;
+}
+.resume-btn:hover { border-color: var(--accentColor); transform: translateY(-2px); }
+.resume-btn.primary { background: linear-gradient(90deg, #c2a4ff, #f59bf8); color: #1a0612; border-color: transparent; font-weight: 500; }
+.resume-sheet { display: block; max-width: 820px; margin: 0 auto; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px #2c2433, 0 30px 90px rgba(170, 66, 255, 0.25); transition: transform 0.4s; }
+.resume-sheet:hover { transform: translateY(-4px); }
+.resume-sheet img { width: 100%; display: block; background: #fff; }
+@media only screen and (max-width: 900px) { .resume-section h2 { font-size: 46px; line-height: 50px; } }
+
+/* five menu items: tighter spacing, and the email moves left of center so it never overlaps the menu */
+@media screen and (min-width: 900px) {
+  .header ul { column-gap: 44px !important; }
+  .navbar-connect { left: 34% !important; }
+}
+@media screen and (min-width: 900px) and (max-width: 1250px) {
+  .navbar-connect { display: none !important; }
+}
+
+.resume-note { color: #a99bb5; font-size: 15px; margin: -16px 0 0; }
+.resume-section { margin-bottom: 120px !important; }
+
+/* project highlights and buttons on a Work card */
+.work-highlights { margin: 16px 0 0; padding-left: 18px; color: #c9c1cf; font-size: 14px; line-height: 1.5; font-weight: 300; }
+.work-highlights li { margin-bottom: 4px; }
+.proj-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.proj-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 30px; font-size: 13px; letter-spacing: .3px;
+  border: 1px solid #4a3a5c; color: #eadff2; text-decoration: none; transition: border-color .3s, background .3s, transform .3s; }
+.proj-btn:first-child { background: linear-gradient(90deg, #c2a4ff, #f59bf8); color: #1a0612; border-color: transparent; font-weight: 500; }
+.proj-btn:hover { border-color: var(--accentColor); transform: translateY(-2px); }
+
+/* --- Work cards fit the screen height on desktop --- */
+@media only screen and (min-width: 1026px) {
+  .work-section h2 { font-size: clamp(38px, 7vh, 70px) !important; margin-top: clamp(64px, 11vh, 100px) !important; margin-bottom: clamp(14px, 3vh, 30px) !important; }
+  .work-flex { min-height: 0; }
+  .work-box {
+    height: 100%; min-height: 0; overflow: hidden;
+    gap: clamp(14px, 2.6vh, 40px) !important;
+    padding-top: clamp(18px, 3.6vh, 60px) !important; padding-bottom: clamp(18px, 3.6vh, 60px) !important;
+  }
+  .work-info, .work-image { flex: 0 1 auto; min-height: 0; }
+  .work-title { margin-bottom: clamp(8px, 1.6vh, 20px); }
+  .work-title h3 { font-size: clamp(30px, 5vh, 50px) !important; line-height: 1 !important; }
+  .work-cover { min-height: 0 !important; padding: clamp(16px, 3vh, 34px); gap: clamp(10px, 2vh, 22px); }
+  .work-cover img, .work-cover-mono { width: clamp(42px, 7vh, 72px); height: clamp(42px, 7vh, 72px); }
+  .work-cover p { font-size: clamp(13px, 1.8vh, 16px); line-height: 1.5; }
+  .work-highlights { font-size: clamp(12px, 1.6vh, 14px); margin-top: clamp(8px, 1.4vh, 16px); }
+  .work-highlights li { margin-bottom: 2px; }
+  .proj-btns { margin-top: clamp(10px, 1.6vh, 16px); gap: 8px; flex-wrap: nowrap; }
+  .proj-btn { padding: clamp(6px, 1vh, 8px) 13px; font-size: 12.5px; white-space: nowrap; }
+}
+@media only screen and (min-width: 1026px) and (max-width: 1400px) {
+  .work-box { width: 420px !important; padding-left: 34px !important; padding-right: 34px !important; }
+}
+
+/* project screenshot as the card cover */
+.work-shot { position: relative; display: block; width: 100%; padding: 0; border: 1px solid #3a2a4c; border-radius: 12px; overflow: hidden; background: #0b080c; cursor: pointer; aspect-ratio: 16 / 10.5; box-shadow: 0 20px 50px rgba(127, 64, 255, 0.18); }
+.work-shot-img { width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block; transition: transform 0.6s ease; }
+.work-shot:hover .work-shot-img { transform: scale(1.04); }
+.work-shot-badge { position: absolute; left: 12px; bottom: 12px; }
+.work-shot-badge img, .work-shot-badge .work-cover-mono { width: 44px !important; height: 44px !important; border-radius: 10px; box-shadow: 0 6px 18px rgba(0,0,0,.5); background: #fff; object-fit: contain; display: grid; place-items: center; font-size: 12px; }
+.work-shot-hint { position: absolute; right: 12px; bottom: 12px; font-size: 12px; padding: 6px 12px; border-radius: 20px; background: rgba(11, 8, 12, 0.78); color: #f3eaf7; border: 1px solid #4a3a5c; opacity: 0; transform: translateY(4px); transition: 0.25s; }
+.work-shot:hover .work-shot-hint, .work-shot:focus-visible .work-shot-hint { opacity: 1; transform: none; }
+@media (hover: none) { .work-shot-hint { opacity: 1; transform: none; } }
