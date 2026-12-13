@@ -21,11 +21,3 @@ All content (hero text, bio, experience, volunteering, courses, projects, educat
 The 3D avatar is built in `src/three/Character.tsx` and placed in the hero by `src/components/Character/index.tsx`; the scroll animations are in `src/components/utils/GsapScroll.ts`; change her hijab, outfit and skin colours in the `LOOK` block at the top. If a visitor's device can't show 3D, the rest of the site still loads.
 
 **Tech stack** - React, TypeScript, Vite, Three.js (React Three Fiber), GSAP + ScrollTrigger, Lenis smooth scroll, Rapier physics
-
-## Credits
-
-Layout, styles and animations adapted from the open-source 3D developer portfolio template by Redoyanul Haque (MIT), the same template family as Rajesh Chityal's portfolio. The 3D avatar is original.
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
