@@ -6,17 +6,6 @@ This repository contains the portfolio website of **Samira Akram**, a Computer S
 - GitHub: https://github.com/sam1ra-ak
 - Email: samira.akram@yahoo.com
 
-## Run it 🛠️
-
-```bash
-npm install
-npm run dev      # local preview
-npm run build    # production build in dist/ (deploy this to Vercel/Netlify)
-npm run build:single   # one self-contained file: dist-single/index.html (double-click to open; resume included)
-```
-
-Don't open `index.html` in the project folder directly: it only works through `npm run dev` or a build.
-
 All content (hero text, bio, experience, volunteering, courses, projects, education, skills, awards, links) lives in `src/data.ts`. Edit that one file to update the site.
 The 3D avatar is built in `src/three/Character.tsx` and placed in the hero by `src/components/Character/index.tsx`; the scroll animations are in `src/components/utils/GsapScroll.ts`; change her hijab, outfit and skin colours in the `LOOK` block at the top. If a visitor's device can't show 3D, the rest of the site still loads.
 
